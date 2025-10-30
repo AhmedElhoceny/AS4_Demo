@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AS4_Demo</name>
+    </assembly>
+    <members>
+        <member name="M:AS4_Demo.Controllers.AS4Controller.SendMessage(AS4_Demo.Models.SendMessageRequest)">
+            <summary>
+            Send an AS4 message to a specified endpoint
+            </summary>
+        </member>
+        <member name="M:AS4_Demo.Controllers.AS4Controller.ReceiveMessage">
+            <summary>
+            Receive AS4 messages (webhook endpoint)
+            </summary>
+        </member>
+        <member name="M:AS4_Demo.Controllers.AS4Controller.GetSettings">
+            <summary>
+            Get current AS4 settings
+            </summary>
+        </member>
+        <member name="M:AS4_Demo.Controllers.AS4Controller.BuildMessage(AS4_Demo.Models.SendMessageRequest)">
+            <summary>
+            Build AS4 message (for testing/preview purposes)
+            </summary>
+        </member>
+        <member name="M:AS4_Demo.Controllers.AS4Controller.ParseMessage(System.String)">
+            <summary>
+            Parse AS4 message (for testing purposes)
+            </summary>
+        </member>
+        <member name="M:AS4_Demo.Controllers.AS4Controller.HealthCheck">
+            <summary>
+            Health check endpoint
+            </summary>
+        </member>
+    </members>
+</doc>

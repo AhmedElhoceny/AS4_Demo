@@ -1,0 +1,31 @@
+{
+  "toPartyId": "demo-recipient",
+  "toEndpoint": "https://httpbin.org/post",
+  "service": "demo-service",
+  "action": "submit-document",
+  "conversationId": "demo-conversation-001",
+  "refToMessageId": null,
+  "payloads": [
+    {
+      "contentId": "invoice-001",
+      "mimeType": "application/xml",
+      "content": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPGludm9pY2U+CiAgPGlkPjAwMTwvaWQ+CiAgPGFtb3VudD4xMDAwPC9hbW91bnQ+CiAgPGN1cnJlbmN5PlVTRDwvY3VycmVuY3k+CjwvaW52b2ljZT4=",
+      "filename": "invoice-001.xml"
+    }
+  ],
+  "properties": [
+    {
+      "name": "documentType",
+      "value": "invoice",
+      "type": "string"
+    },
+    {
+      "name": "priority",
+      "value": "high"
+    },
+    {
+      "name": "originalSender",
+      "value": "accounting@company.com"
+    }
+  ]
+}
